@@ -1,0 +1,145 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /MediaBox [0 0 612 792] /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3408 >>
+stream
+BT
+/F2 19 Tf
+1 0 0 1 46 758 Tm
+(NAGARAJ S CHITAPUR) Tj
+/F1 9 Tf
+1 0 0 1 46 735 Tm
+(+91-6362590243  |  nagarajchittapur18@gmail.com) Tj
+/F1 9 Tf
+1 0 0 1 46 721.5 Tm
+(linkedin.com/in/nagaraj-chitapur  |  github.com/nagarajchittapur18-dev) Tj
+/F2 11 Tf
+1 0 0 1 46 698 Tm
+(EDUCATION) Tj
+/F2 9.5 Tf
+1 0 0 1 46 682 Tm
+(Master of Computer Applications \(MCA\)  |  2025 - Present  |  CGPA: 8.75) Tj
+/F1 9 Tf
+1 0 0 1 46 668.5 Tm
+(Presidency University, Bengaluru, Karnataka) Tj
+/F2 9.5 Tf
+1 0 0 1 46 655 Tm
+(Bachelor of Computer Applications \(BCA\)  |  2022 - 2025  |  CGPA: 8.73) Tj
+/F1 9 Tf
+1 0 0 1 46 641.5 Tm
+(ARJ BCA College, Ilkal) Tj
+/F2 11 Tf
+1 0 0 1 46 619 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 46 603 Tm
+(Languages: Python, Java, PHP, SQL) Tj
+/F1 9 Tf
+1 0 0 1 46 589.5 Tm
+(Web: HTML5, CSS3, JavaScript, REST API) Tj
+/F1 9 Tf
+1 0 0 1 46 576 Tm
+(Frameworks: Django, Flask) Tj
+/F1 9 Tf
+1 0 0 1 46 562.5 Tm
+(AI/ML: Machine Learning, Deep Learning, Generative AI, TensorFlow, Keras, Scikit-learn) Tj
+/F1 9 Tf
+1 0 0 1 46 549 Tm
+(NLP: Natural Language Processing, Word2Vec, BiLSTM, Attention Mechanism) Tj
+/F1 9 Tf
+1 0 0 1 46 535.5 Tm
+(Computer Vision: OpenCV, DeepFace) Tj
+/F1 9 Tf
+1 0 0 1 46 522 Tm
+(Databases: MySQL, SQLite, MongoDB) Tj
+/F1 9 Tf
+1 0 0 1 46 508.5 Tm
+(Tools: Git, GitHub, VS Code) Tj
+/F2 11 Tf
+1 0 0 1 46 486 Tm
+(PROJECTS) Tj
+/F2 9.5 Tf
+1 0 0 1 46 470 Tm
+(Smart AgroAssist \(Django, Python, ML, Deep Learning, HTML, CSS, JavaScript\)) Tj
+/F1 8.5 Tf
+1 0 0 1 46 456.5 Tm
+(- AI-powered agriculture platform for crop recommendation, fertilizer guidance, and plant disease detection.) Tj
+/F1 8.5 Tf
+1 0 0 1 46 444.5 Tm
+(- Integrated an AI chatbot, weather information, and personalized farming assistance dashboard.) Tj
+/F2 9.5 Tf
+1 0 0 1 46 432.5 Tm
+(AI Mental Stress Detection \(Python, Flask, TensorFlow, Keras, DeepFace, OpenCV, SQLite\)) Tj
+/F1 8.5 Tf
+1 0 0 1 46 419 Tm
+(- ANN-based AI system to predict stress levels from behavioral data with facial emotion detection.) Tj
+/F1 8.5 Tf
+1 0 0 1 46 407 Tm
+(- Built a Flask app with authentication, analytics, prediction history, and stress-trend visualization.) Tj
+/F2 9.5 Tf
+1 0 0 1 46 395 Tm
+(Twitter Hate Speech Detector \(Python, Flask, TensorFlow, NLP, Word2Vec, MySQL\)) Tj
+/F1 8.5 Tf
+1 0 0 1 46 381.5 Tm
+(- NLP classifier using BiLSTM with Attention to classify tweets as hate speech, offensive, or neutral.) Tj
+/F1 8.5 Tf
+1 0 0 1 46 369.5 Tm
+(- Built Flask app with prediction history, analytics dashboard, REST API, and responsive UI.) Tj
+/F2 9.5 Tf
+1 0 0 1 46 357.5 Tm
+(Fake Offer Letter Phishing Inspector \(Python, Flask, NLP, Machine Learning, HTML, CSS\)) Tj
+/F1 8.5 Tf
+1 0 0 1 46 344 Tm
+(- NLP-based phishing analysis system to flag potentially fraudulent job and offer letters.) Tj
+/F1 8.5 Tf
+1 0 0 1 46 332 Tm
+(- Implemented risk scoring, phishing indicators, and Flask web interface for document analysis.) Tj
+/F2 11 Tf
+1 0 0 1 46 311 Tm
+(CERTIFICATIONS) Tj
+/F1 9 Tf
+1 0 0 1 46 295 Tm
+(IBM SkillsBuild - AI Fundamentals  |  Cisco Networking Academy - Networking Course) Tj
+/F2 11 Tf
+1 0 0 1 46 272.5 Tm
+(LEADERSHIP & ACTIVITIES) Tj
+/F1 9 Tf
+1 0 0 1 46 256.5 Tm
+(Coordinated a college IT festival and organized coding competitions; led the coding team "Code Veda.") Tj
+/F2 11 Tf
+1 0 0 1 46 234 Tm
+(SOFT SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 46 218 Tm
+(Communication  |  Leadership  |  Teamwork  |  Adaptability  |  Problem Solving) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3856
+%%EOF

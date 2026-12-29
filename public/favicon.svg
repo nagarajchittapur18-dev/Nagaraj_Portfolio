@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="nc-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5ee7ff" />
+      <stop offset="55%" stop-color="#1e6bff" />
+      <stop offset="100%" stop-color="#0b4dff" />
+    </linearGradient>
+    <linearGradient id="nc-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081224" />
+      <stop offset="100%" stop-color="#03060f" />
+    </linearGradient>
+  </defs>
+  <polygon
+    points="32,3 58,18 58,46 32,61 6,46 6,18"
+    fill="url(#nc-bg)"
+    stroke="url(#nc-grad)"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    fill="url(#nc-grad)"
+    font-family="Impact, 'Arial Narrow', sans-serif"
+    font-size="26"
+    letter-spacing="1.5"
+  >NC</text>
+</svg>
